@@ -1,0 +1,11 @@
+{
+  "module_name": "app",
+  "build_flavor": "",
+  "java_version": "17",
+  "create_release": true,
+  "is_prerelease": false,
+  "last_version_code": 3,
+  "last_version_name": "1.2",
+  "last_release_tag": "v1.2",
+  "updated_at_epoch": 1797522705
+}
