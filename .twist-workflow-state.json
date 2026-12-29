@@ -4,8 +4,8 @@
   "java_version": "17",
   "create_release": true,
   "is_prerelease": false,
-  "last_version_code": 9,
-  "last_version_name": "1.8",
-  "last_release_tag": "v1.8",
-  "updated_at_epoch": 1798455188
+  "last_version_code": 10,
+  "last_version_name": "1.9",
+  "last_release_tag": "v1.9",
+  "updated_at_epoch": 1798575565
 }
